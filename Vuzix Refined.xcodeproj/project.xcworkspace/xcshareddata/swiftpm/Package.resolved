@@ -1,0 +1,15 @@
+{
+  "originHash" : "d55d0bd4a5fd70f941baba299d1a83055dc281401a731022997a65278327f104",
+  "pins" : [
+    {
+      "identity" : "ultralitesdk-releases-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Vuzix/UltraliteSDK-releases-iOS",
+      "state" : {
+        "branch" : "main",
+        "revision" : "3e30fc528bab0c93a9e7b20c622cd2ab2409218d"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,614 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4AB03C772CE2B8ED007BFFE9 /* UltraliteSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 4AB03C762CE2B8ED007BFFE9 /* UltraliteSDK */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4AB03C572CE2B89A007BFFE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4AB03C382CE2B899007BFFE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AB03C3F2CE2B899007BFFE9;
+			remoteInfo = "Vuzix Refined";
+		};
+		4AB03C612CE2B89A007BFFE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4AB03C382CE2B899007BFFE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AB03C3F2CE2B899007BFFE9;
+			remoteInfo = "Vuzix Refined";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4AB03C402CE2B899007BFFE9 /* Vuzix Refined.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Vuzix Refined.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AB03C562CE2B89A007BFFE9 /* Vuzix RefinedTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Vuzix RefinedTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AB03C602CE2B89A007BFFE9 /* Vuzix RefinedUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Vuzix RefinedUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4AB03C682CE2B89A007BFFE9 /* Exceptions for "Vuzix Refined" folder in "Vuzix Refined" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4AB03C3F2CE2B899007BFFE9 /* Vuzix Refined */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4AB03C422CE2B899007BFFE9 /* Vuzix Refined */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4AB03C682CE2B89A007BFFE9 /* Exceptions for "Vuzix Refined" folder in "Vuzix Refined" target */,
+			);
+			path = "Vuzix Refined";
+			sourceTree = "<group>";
+		};
+		4AB03C592CE2B89A007BFFE9 /* Vuzix RefinedTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Vuzix RefinedTests";
+			sourceTree = "<group>";
+		};
+		4AB03C632CE2B89A007BFFE9 /* Vuzix RefinedUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Vuzix RefinedUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4AB03C3D2CE2B899007BFFE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AB03C772CE2B8ED007BFFE9 /* UltraliteSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB03C532CE2B89A007BFFE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB03C5D2CE2B89A007BFFE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4AB03C372CE2B899007BFFE9 = {
+			isa = PBXGroup;
+			children = (
+				4AB03C422CE2B899007BFFE9 /* Vuzix Refined */,
+				4AB03C592CE2B89A007BFFE9 /* Vuzix RefinedTests */,
+				4AB03C632CE2B89A007BFFE9 /* Vuzix RefinedUITests */,
+				4AB03C752CE2B8ED007BFFE9 /* Frameworks */,
+				4AB03C412CE2B899007BFFE9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4AB03C412CE2B899007BFFE9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4AB03C402CE2B899007BFFE9 /* Vuzix Refined.app */,
+				4AB03C562CE2B89A007BFFE9 /* Vuzix RefinedTests.xctest */,
+				4AB03C602CE2B89A007BFFE9 /* Vuzix RefinedUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4AB03C752CE2B8ED007BFFE9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4AB03C3F2CE2B899007BFFE9 /* Vuzix Refined */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AB03C692CE2B89A007BFFE9 /* Build configuration list for PBXNativeTarget "Vuzix Refined" */;
+			buildPhases = (
+				4AB03C3C2CE2B899007BFFE9 /* Sources */,
+				4AB03C3D2CE2B899007BFFE9 /* Frameworks */,
+				4AB03C3E2CE2B899007BFFE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4AB03C422CE2B899007BFFE9 /* Vuzix Refined */,
+			);
+			name = "Vuzix Refined";
+			packageProductDependencies = (
+				4AB03C762CE2B8ED007BFFE9 /* UltraliteSDK */,
+			);
+			productName = "Vuzix Refined";
+			productReference = 4AB03C402CE2B899007BFFE9 /* Vuzix Refined.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4AB03C552CE2B89A007BFFE9 /* Vuzix RefinedTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AB03C6E2CE2B89A007BFFE9 /* Build configuration list for PBXNativeTarget "Vuzix RefinedTests" */;
+			buildPhases = (
+				4AB03C522CE2B89A007BFFE9 /* Sources */,
+				4AB03C532CE2B89A007BFFE9 /* Frameworks */,
+				4AB03C542CE2B89A007BFFE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4AB03C582CE2B89A007BFFE9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4AB03C592CE2B89A007BFFE9 /* Vuzix RefinedTests */,
+			);
+			name = "Vuzix RefinedTests";
+			packageProductDependencies = (
+			);
+			productName = "Vuzix RefinedTests";
+			productReference = 4AB03C562CE2B89A007BFFE9 /* Vuzix RefinedTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4AB03C5F2CE2B89A007BFFE9 /* Vuzix RefinedUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AB03C712CE2B89A007BFFE9 /* Build configuration list for PBXNativeTarget "Vuzix RefinedUITests" */;
+			buildPhases = (
+				4AB03C5C2CE2B89A007BFFE9 /* Sources */,
+				4AB03C5D2CE2B89A007BFFE9 /* Frameworks */,
+				4AB03C5E2CE2B89A007BFFE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4AB03C622CE2B89A007BFFE9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4AB03C632CE2B89A007BFFE9 /* Vuzix RefinedUITests */,
+			);
+			name = "Vuzix RefinedUITests";
+			packageProductDependencies = (
+			);
+			productName = "Vuzix RefinedUITests";
+			productReference = 4AB03C602CE2B89A007BFFE9 /* Vuzix RefinedUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4AB03C382CE2B899007BFFE9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					4AB03C3F2CE2B899007BFFE9 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					4AB03C552CE2B89A007BFFE9 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 4AB03C3F2CE2B899007BFFE9;
+					};
+					4AB03C5F2CE2B89A007BFFE9 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 4AB03C3F2CE2B899007BFFE9;
+					};
+				};
+			};
+			buildConfigurationList = 4AB03C3B2CE2B899007BFFE9 /* Build configuration list for PBXProject "Vuzix Refined" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4AB03C372CE2B899007BFFE9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4AB03C742CE2B8E7007BFFE9 /* XCRemoteSwiftPackageReference "UltraliteSDK-releases-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4AB03C412CE2B899007BFFE9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4AB03C3F2CE2B899007BFFE9 /* Vuzix Refined */,
+				4AB03C552CE2B89A007BFFE9 /* Vuzix RefinedTests */,
+				4AB03C5F2CE2B89A007BFFE9 /* Vuzix RefinedUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4AB03C3E2CE2B899007BFFE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB03C542CE2B89A007BFFE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB03C5E2CE2B89A007BFFE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4AB03C3C2CE2B899007BFFE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB03C522CE2B89A007BFFE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AB03C5C2CE2B89A007BFFE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4AB03C582CE2B89A007BFFE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AB03C3F2CE2B899007BFFE9 /* Vuzix Refined */;
+			targetProxy = 4AB03C572CE2B89A007BFFE9 /* PBXContainerItemProxy */;
+		};
+		4AB03C622CE2B89A007BFFE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AB03C3F2CE2B899007BFFE9 /* Vuzix Refined */;
+			targetProxy = 4AB03C612CE2B89A007BFFE9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4AB03C6A2CE2B89A007BFFE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Vuzix Refined/Vuzix Refined.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Vuzix Refined/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VuzixRefined;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4AB03C6B2CE2B89A007BFFE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Vuzix Refined/Vuzix Refined.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Vuzix Refined/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VuzixRefined;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4AB03C6C2CE2B89A007BFFE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4AB03C6D2CE2B89A007BFFE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4AB03C6F2CE2B89A007BFFE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VuzixRefinedTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vuzix Refined.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vuzix Refined";
+			};
+			name = Debug;
+		};
+		4AB03C702CE2B89A007BFFE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VuzixRefinedTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vuzix Refined.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vuzix Refined";
+			};
+			name = Release;
+		};
+		4AB03C722CE2B89A007BFFE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VuzixRefinedUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Vuzix Refined";
+			};
+			name = Debug;
+		};
+		4AB03C732CE2B89A007BFFE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.VuzixRefinedUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Vuzix Refined";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4AB03C3B2CE2B899007BFFE9 /* Build configuration list for PBXProject "Vuzix Refined" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AB03C6C2CE2B89A007BFFE9 /* Debug */,
+				4AB03C6D2CE2B89A007BFFE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4AB03C692CE2B89A007BFFE9 /* Build configuration list for PBXNativeTarget "Vuzix Refined" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AB03C6A2CE2B89A007BFFE9 /* Debug */,
+				4AB03C6B2CE2B89A007BFFE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4AB03C6E2CE2B89A007BFFE9 /* Build configuration list for PBXNativeTarget "Vuzix RefinedTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AB03C6F2CE2B89A007BFFE9 /* Debug */,
+				4AB03C702CE2B89A007BFFE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4AB03C712CE2B89A007BFFE9 /* Build configuration list for PBXNativeTarget "Vuzix RefinedUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AB03C722CE2B89A007BFFE9 /* Debug */,
+				4AB03C732CE2B89A007BFFE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4AB03C742CE2B8E7007BFFE9 /* XCRemoteSwiftPackageReference "UltraliteSDK-releases-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Vuzix/UltraliteSDK-releases-iOS";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4AB03C762CE2B8ED007BFFE9 /* UltraliteSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4AB03C742CE2B8E7007BFFE9 /* XCRemoteSwiftPackageReference "UltraliteSDK-releases-iOS" */;
+			productName = UltraliteSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4AB03C382CE2B899007BFFE9 /* Project object */;
+}
